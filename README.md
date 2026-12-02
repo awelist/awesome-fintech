@@ -127,6 +127,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Accounting, Invoicing & Tax
 
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting and bookkeeping software.
+- [Receipt Edit](https://receiptedit.com/developers) – Free US sales tax rate API and a no-signup invoice generator.
 - [Xero](https://www.xero.com/) – Cloud-based accounting platform for SMBs.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and accounting for small businesses.
 - [Wave](https://www.waveapps.com/) – Free accounting and invoicing tools.
