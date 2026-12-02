@@ -98,6 +98,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Polygon.io](https://polygon.io/) – Real-time and historical financial market data APIs.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for equities, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Quandl (Nasdaq Data Link)](https://data.nasdaq.com/) – Economic and financial datasets.
+- [Edgrapi](https://edgrapi.com/) – JSON API for SEC EDGAR filings, insider trades, 13F holdings and XBRL fundamentals, with a remote MCP server for AI agents.
 
 ## Fraud, Risk & Compliance
 
