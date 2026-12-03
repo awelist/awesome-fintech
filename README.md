@@ -106,6 +106,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Riskified](https://www.riskified.com/) – E-commerce fraud and chargeback protection.
 - [Feedzai](https://feedzai.com/) – AI-powered fraud detection for financial institutions.
 - [Featurespace](https://www.featurespace.com/) – Anomaly detection for financial crime.
+- [YPipe](https://ypipe.com/) – Local-first neuro-symbolic AI and MCP governance platform by iunera for regulated financial workflows, scoped RAG, and EU AI Act readiness.
 
 ## RegTech & Identity
 
