@@ -89,6 +89,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Monzo](https://monzo.com/) – Digital bank with built-in budgeting tools.
 - [Revolut](https://www.revolut.com/) – Financial super app with banking, cards, and analytics.
 - [Emma](https://emma-app.com/) – Personal finance app for tracking spending and subscriptions.
+- [Cálculo de Finiquito](https://calculodefiniquito.com.mx) – Free calculator for severance pay (finiquito) and dismissal settlement (liquidación) in Mexico under the 2026 Federal Labor Law.
 
 ## Financial Data & Market APIs
 
