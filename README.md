@@ -115,6 +115,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Jumio](https://www.jumio.com/) – AI-powered identity verification services.
 - [Kausate](https://kausate.com/) – Company registry and KYB API providing company records, shareholder and beneficial ownership information, financial filings, official documents, and company change monitoring across supported jurisdictions.
 - [ComplyAdvantage](https://complyadvantage.com/) – AML risk intelligence and screening.
+- [secuveri](https://secuveri.com/) – Swiss identity and age verification API: ID document and NFC chip checks, liveness, face match and sanctions/PEP screening, with EU data hosting.
 
 ## Blockchain & Crypto Infrastructure
 
