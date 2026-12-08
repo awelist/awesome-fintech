@@ -65,6 +65,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Stripe Issuing](https://stripe.com/issuing) – APIs for creating and managing virtual and physical cards.
 - [Adyen Issuing](https://www.adyen.com/card-issuing) – End-to-end card issuing solution.
 - [Unit](https://www.unit.co/) – Embedded finance platform with card issuing and banking.
+- [IMBA Wallet Agent API](https://api-docs.imbawallet.com) – Ed25519 REST API & MIT MCP servers for programmatic USDT-funded virtual Visa/Mastercard card issuance (Apple/Google Pay), travel eSIMs, and gift cards.
 
 ## Lending & Credit
 
