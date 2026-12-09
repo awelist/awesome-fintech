@@ -89,6 +89,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Monzo](https://monzo.com/) – Digital bank with built-in budgeting tools.
 - [Revolut](https://www.revolut.com/) – Financial super app with banking, cards, and analytics.
 - [Emma](https://emma-app.com/) – Personal finance app for tracking spending and subscriptions.
+- [Sub-Bleed Scanner CLI](https://github.com/pjrpjr/sub-bleed-scanner-cli) – 100% local, zero-upload MIT Python CLI that scans bank and credit card CSV statements for recurring subscriptions and quiet price hikes.
 
 ## Financial Data & Market APIs
 
