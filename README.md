@@ -89,6 +89,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Monzo](https://monzo.com/) – Digital bank with built-in budgeting tools.
 - [Revolut](https://www.revolut.com/) – Financial super app with banking, cards, and analytics.
 - [Emma](https://emma-app.com/) – Personal finance app for tracking spending and subscriptions.
+- [Life Insurance Cost Calculator](https://hansgoldstein.com/calculators/life-insurance-cost-calculator/) – Free calculator giving monthly price ranges for term, whole life, universal life, indexed universal life and final expense coverage by age, sex, tobacco use and coverage amount.
 
 ## Financial Data & Market APIs
 
