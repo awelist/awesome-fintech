@@ -50,6 +50,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Checkout.com](https://www.checkout.com/) – Cloud-based payment processing platform.
 - [Wise](https://wise.com/) – Cross-border payments with transparent exchange rates.
 - [Payoneer](https://www.payoneer.com/) – Global payments platform for freelancers and marketplaces.
+- [FeeFlow](https://feeflowcalculator.com/) – Client-side payment intelligence tool, Stripe statement auditor, and cross-border FX fee comparator covering 460+ gateways across 123+ countries.
 
 ## Banking & Open Banking
 
