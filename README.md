@@ -98,6 +98,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Polygon.io](https://polygon.io/) – Real-time and historical financial market data APIs.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for equities, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Quandl (Nasdaq Data Link)](https://data.nasdaq.com/) – Economic and financial datasets.
+- [Unhidea Research MCP](https://unhidea.com/en/mcp) – Remote Streamable HTTP & OAuth 2.0 MCP server providing structured Wall Street sell-side equity research, cross-bank company dossiers, macro calendars, and market risk indicators.
 
 ## Fraud, Risk & Compliance
 
