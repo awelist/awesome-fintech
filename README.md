@@ -65,6 +65,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Stripe Issuing](https://stripe.com/issuing) – APIs for creating and managing virtual and physical cards.
 - [Adyen Issuing](https://www.adyen.com/card-issuing) – End-to-end card issuing solution.
 - [Unit](https://www.unit.co/) – Embedded finance platform with card issuing and banking.
+- [BinAPI24](https://binapi24.com/) – BIN lookup API: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits of a card.
 
 ## Lending & Credit
 
