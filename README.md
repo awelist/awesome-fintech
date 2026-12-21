@@ -140,6 +140,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Open Banking APIs](https://www.openbanking.org.uk/) – Standards-based financial APIs.
 - [AWS for Financial Services](https://aws.amazon.com/financial-services/) – Cloud infrastructure for FinTech workloads.
 - [Google Cloud for FinTech](https://cloud.google.com/solutions/financial-services) – Cloud services for financial applications.
+- [XMRList API](https://xmrlist.com/api) – Free public API for a hand-reviewed directory of businesses that accept Monero, with KYC policy, payment processor and uptime data.
 
 ## Learning Resources
 
