@@ -99,6 +99,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for equities, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Quandl (Nasdaq Data Link)](https://data.nasdaq.com/) – Economic and financial datasets.
 - [Equibles](https://equibles.com/) – Stock market data API and MCP server: SEC filings (10-K, 10-Q, 8-K, Form 4, 13F), as-reported financial statements, earnings call transcripts, insider and institutional holdings, short interest, and stock, crypto and forex prices.
+- [AI K-Stock Data](https://aikstockdata.com) – Korean equity data API and remote MCP server: T+1 confirmed closing prices for KOSPI, KOSDAQ and KONEX listings, DART disclosures with receipt time, and earnings. No API key required.
 
 ## Fraud, Risk & Compliance
 
