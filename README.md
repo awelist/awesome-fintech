@@ -89,6 +89,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Monzo](https://monzo.com/) – Digital bank with built-in budgeting tools.
 - [Revolut](https://www.revolut.com/) – Financial super app with banking, cards, and analytics.
 - [Emma](https://emma-app.com/) – Personal finance app for tracking spending and subscriptions.
+- [CinchDollars Savings & Time-to-Cashout Calculator](https://www.cinchdollars.com/savings-goal-time-to-cashout-calculator) – Free browser-based goal planner estimating weeks to reach a cashout or micro-savings target from weekly activity, payouts, and bonuses with no signup.
 
 ## Financial Data & Market APIs
 
