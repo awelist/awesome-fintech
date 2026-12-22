@@ -116,6 +116,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Jumio](https://www.jumio.com/) – AI-powered identity verification services.
 - [Kausate](https://kausate.com/) – Company registry and KYB API providing company records, shareholder and beneficial ownership information, financial filings, official documents, and company change monitoring across supported jurisdictions.
 - [ComplyAdvantage](https://complyadvantage.com/) – AML risk intelligence and screening.
+- [DoraFolio](https://zybric.com/dorafolio) – Browser-local validator for the EU DORA Register of Information (ITS 2024/2956) xBRL-CSV package, with automated repair suggestions and GLEIF LEI checks; free tier plus paid plans.
 
 ## Blockchain & Crypto Infrastructure
 
