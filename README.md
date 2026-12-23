@@ -99,6 +99,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for equities, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Quandl (Nasdaq Data Link)](https://data.nasdaq.com/) – Economic and financial datasets.
 - [Equibles](https://equibles.com/) – Stock market data API and MCP server: SEC filings (10-K, 10-Q, 8-K, Form 4, 13F), as-reported financial statements, earnings call transcripts, insider and institutional holdings, short interest, and stock, crypto and forex prices.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) – Live crypto news wire ranked by market impact, with a free keyless MCP server and public RSS feeds.
 
 ## Fraud, Risk & Compliance
 
