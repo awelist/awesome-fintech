@@ -50,6 +50,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Checkout.com](https://www.checkout.com/) – Cloud-based payment processing platform.
 - [Wise](https://wise.com/) – Cross-border payments with transparent exchange rates.
 - [Payoneer](https://www.payoneer.com/) – Global payments platform for freelancers and marketplaces.
+- [SwapRoute Pay](https://botshelfvampire.com/swaproute-pay/?lang=en) – Non-custodial stablecoin payment links, QR codes and a payment button for receiving USDC or USDT, paid directly to the recipient wallet (0.25% fee).
 
 ## Banking & Open Banking
 
