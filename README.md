@@ -140,6 +140,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Open Banking APIs](https://www.openbanking.org.uk/) – Standards-based financial APIs.
 - [AWS for Financial Services](https://aws.amazon.com/financial-services/) – Cloud infrastructure for FinTech workloads.
 - [Google Cloud for FinTech](https://cloud.google.com/solutions/financial-services) – Cloud services for financial applications.
+- - [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) - Open-source HTTP 402 machine-payment and post-quantum settlement MCP server with deterministic per-agent spend caps and kill-switch controls.
+
 
 ## Learning Resources
 
