@@ -132,6 +132,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and accounting for small businesses.
 - [Wave](https://www.waveapps.com/) – Free accounting and invoicing tools.
 - [TaxJar](https://www.taxjar.com/) – Automated sales tax calculation and filing.
+- [VAT GPT](https://vatgpt.de/en) – German tax software in the browser for online sellers on Amazon and eBay, self-employed people and small businesses. It prepares advance VAT returns, annual VAT returns, EÜR (income surplus statement), trade tax and income tax returns and, with VAT GPT Pro, sends them to the tax office through ELSTER. With VAT GPT Pro it sends OSS returns directly to the Federal Central Tax Office (BZSt).
 
 ## Developer Tools & Infrastructure
 
