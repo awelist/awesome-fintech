@@ -83,6 +83,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Alpaca](https://alpaca.markets/) – API-first stock trading and brokerage platform.
 
 ## Personal Finance & Budgeting
+- [401kCalc](https://401kcalc.net/) – Free 401(k) retirement calculator with 2026 & 2027 IRS contribution limits, employer match, and Roth vs Traditional comparisons.
 
 - [Mint](https://mint.intuit.com/) – Personal finance and budgeting app.
 - [YNAB](https://www.ynab.com/) – Budgeting software based on zero-based budgeting.
