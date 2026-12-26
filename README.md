@@ -130,6 +130,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting and bookkeeping software.
 - [Xero](https://www.xero.com/) – Cloud-based accounting platform for SMBs.
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and accounting for small businesses.
+- [LevelPDF](https://levelpdf.com/) – Browser-based European EN 16931 e-invoicing (XRechnung, ZUGFeRD/Factur-X PDF/A-3b, Peppol UBL) and ISO 20022 SEPA validation and conversion suite.
 - [Wave](https://www.waveapps.com/) – Free accounting and invoicing tools.
 - [TaxJar](https://www.taxjar.com/) – Automated sales tax calculation and filing.
 
