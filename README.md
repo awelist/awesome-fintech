@@ -132,6 +132,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and accounting for small businesses.
 - [Wave](https://www.waveapps.com/) – Free accounting and invoicing tools.
 - [TaxJar](https://www.taxjar.com/) – Automated sales tax calculation and filing.
+- [InvoiceVan Handyman Invoice Template](https://invoicevan.com/handyman-invoice-template) – Job invoices and partial payment records for independent repair workers.
 
 ## Developer Tools & Infrastructure
 
