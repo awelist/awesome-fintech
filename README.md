@@ -132,6 +132,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [FreshBooks](https://www.freshbooks.com/) – Invoicing and accounting for small businesses.
 - [Wave](https://www.waveapps.com/) – Free accounting and invoicing tools.
 - [TaxJar](https://www.taxjar.com/) – Automated sales tax calculation and filing.
+- [Wasooli.Online](https://wasooli.online/) – Recurring billing and fee collection for gyms, housing societies and schools in Pakistan, with WhatsApp bills and 1LINK 1Bill and Raast payments.
 
 ## Developer Tools & Infrastructure
 
