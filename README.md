@@ -89,6 +89,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Monzo](https://monzo.com/) – Digital bank with built-in budgeting tools.
 - [Revolut](https://www.revolut.com/) – Financial super app with banking, cards, and analytics.
 - [Emma](https://emma-app.com/) – Personal finance app for tracking spending and subscriptions.
+- [PixelNoteStudio Free Calculators](https://pixelnotestudio.github.io/seller-delivery-calculators/) – Free, no-sign-up browser calculators for Korean severance pay and unemployment benefit, salary take-home, VAT and freelancer tax, freelance rates, housing costs, savings and couple bill sharing (MIT-licensed source on GitHub).
 
 ## Financial Data & Market APIs
 
