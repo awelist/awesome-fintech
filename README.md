@@ -116,7 +116,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Jumio](https://www.jumio.com/) – AI-powered identity verification services.
 - [Kausate](https://kausate.com/) – Company registry and KYB API providing company records, shareholder and beneficial ownership information, financial filings, official documents, and company change monitoring across supported jurisdictions.
 - [ComplyAdvantage](https://complyadvantage.com/) – AML risk intelligence and screening.
-
+- [Sentinel Quant & Hedge Fund Compliance OS (Hadj Studio)](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) – Self-hosted, air-gapped, zero-data-retention AI compliance operating system for US, UK, Canada, and EU hedge funds covering SEC 17a-4, MiFID II, and DORA ($2,500/mo fixed institutional license, no discounts).
+ 
 ## Blockchain & Crypto Infrastructure
 
 - [Coinbase](https://www.coinbase.com/) – Cryptocurrency exchange and developer APIs.
